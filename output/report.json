@@ -1,0 +1,495 @@
+{
+ "updated_at": "2026-12-30 17:19:40",
+ "candidates": 47,
+ "valid": 29,
+ "elapsed": 99.5,
+ "details": [
+  {
+   "name": "饭太硬接口",
+   "url": "http://www.xn--sss604efuw.net/tv",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "肥猫接口",
+   "url": "http://xn--z7x900a.net",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "摸鱼儿接口",
+   "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
+   "result": "fetch-error: HTTPConnectionPool(host='xn--ihqu10cn4c.xn--v4q818",
+   "kept": 0
+  },
+  {
+   "name": "王小二放牛娃接口",
+   "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "王小二放牛娃新接口",
+   "url": "https://9280.kstore.vip/newwex.json",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "哈基米",
+   "url": "https://17264.kstore.space/哈基米.png",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "动漫城接口",
+   "url": "https://www.yingm.cc/dm/dm.json",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "俊佬接口",
+   "url": "http://home.jundie.top:81/top98.json",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "道长接口",
+   "url": "https://cdn.gitmirror.com/bb/xduo/libs/master/index.json",
+   "result": "fetch-error: HTTPSConnectionPool(host='cdn.gitmirror.com', port",
+   "kept": 0
+  },
+  {
+   "name": "南风接口",
+   "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "菜妮丝接口",
+   "url": "https://tv.xn--yhqu5zs87a.top",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "HG接口",
+   "url": "https://api.hgyx.vip/hgyx.json",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "dxawi",
+   "url": "https://dxawi.github.io/0/0.json",
+   "result": "fetch-error: HTTP 404",
+   "kept": 0
+  },
+  {
+   "name": "小盒子单仓",
+   "url": "http://xhztv.top/xhz",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "小盒子4K",
+   "url": "http://xhztv.top/4k.json",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "香雅情",
+   "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "宝盒VIP",
+   "url": "https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "真心",
+   "url": "https://www.252035.xyz/z/FongMi.json",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "高天流云",
+   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "分享",
+   "url": "https://raw.githubusercontent.com/maoystv/6/main/000.json",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "短剧",
+   "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "东篱线路",
+   "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "嗷呜线路",
+   "url": "https://9763.kstore.vip/aowu.json",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "L佬线路",
+   "url": "https://android.lushunming.qzz.io/json/index.json",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "苹果CMS资源站",
+   "url": "https://pastebin.com/raw/gtbKvnE1",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "星光影库",
+   "url": "https://xkykmovie.com/api/tvbox/config",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "游魂多仓",
+   "url": "https://www.iyouhun.com/tv/dc",
+   "result": "depot ok(19/23)",
+   "kept": 19
+  },
+  {
+   "name": "游魂多仓（备）",
+   "url": "https://www.iyouhun.com/tv/yh",
+   "result": "no-sites",
+   "kept": 0
+  },
+  {
+   "name": "潇洒单仓",
+   "url": "https://9877.kstore.space/AnotherDS/api.json",
+   "result": "fetch-error: HTTP 404",
+   "kept": 0
+  },
+  {
+   "name": "小盒子多仓",
+   "url": "http://xhztv.top/dc/",
+   "result": "depot ok(4/18)",
+   "kept": 4
+  },
+  {
+   "name": "小盒子多仓（备）",
+   "url": "http://xhztv.top/DC.txt",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "拾光多仓",
+   "url": "http://xmbjm.fh4u.org/dc.txt",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "肥猫",
+   "url": "http://xn--z7x900a.net/tv",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "王二小",
+   "url": "https://d.kstore.dev/download/9280/wex.json",
+   "result": "fetch-error: HTTPSConnectionPool(host='d.kstore.dev', port=443)",
+   "kept": 0
+  },
+  {
+   "name": "老刘备",
+   "url": "https://raw.liucn.cc/box/m.json",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "小马",
+   "url": "https://szyyds.cn/tv/x.json",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "刺桐娱乐",
+   "url": "https://www.cttv.vip/ys/json/ctys.json",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "挺好多仓",
+   "url": "http://ztha.top/TVBox/GYCK.json",
+   "result": "depot ok(6/32)",
+   "kept": 6
+  },
+  {
+   "name": "ttkx",
+   "url": "https://raw.githubusercontent.com/tmoom/ttkx/main/t.json",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "tmoom xh",
+   "url": "https://raw.githubusercontent.com/tmoom/xh/main/t.json",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "小鱼",
+   "url": "https://6800.kstore.vip/fish.json",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "jigedos",
+   "url": "https://raw.githubusercontent.com/jigedos/1024/master/jsm.json",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "jundie",
+   "url": "http://home.jundie.top:81/TVBox/yosakoi.json",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "极简单仓",
+   "url": "https://jihulab.com/tvbox4431737/tvbox/-/raw/main/tv.json",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "mdxgh",
+   "url": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/md.json",
+   "result": "ok",
+   "kept": 1
+  },
+  {
+   "name": "何诚茶锈",
+   "url": "https://raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx.json",
+   "result": "not-json",
+   "kept": 0
+  },
+  {
+   "name": "noimank",
+   "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+   "result": "ok",
+   "kept": 1
+  }
+ ],
+ "entries": [
+  {
+   "name": "肥猫接口",
+   "url": "http://xn--z7x900a.net",
+   "sites": 43,
+   "lives": 1,
+   "fp": "60af7addf89f81d4"
+  },
+  {
+   "name": "王小二放牛娃接口",
+   "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
+   "sites": 99,
+   "lives": 2,
+   "fp": "70feb3b73af1ac88"
+  },
+  {
+   "name": "王小二放牛娃新接口",
+   "url": "https://9280.kstore.vip/newwex.json",
+   "sites": 99,
+   "lives": 2,
+   "fp": "b65dbd0411fb1942"
+  },
+  {
+   "name": "哈基米",
+   "url": "https://17264.kstore.space/哈基米.png",
+   "sites": 166,
+   "lives": 5,
+   "fp": "7c49f821dd59d410"
+  },
+  {
+   "name": "动漫城接口",
+   "url": "https://www.yingm.cc/dm/dm.json",
+   "sites": 27,
+   "lives": 0,
+   "fp": "ff7bac5d5af84b3e"
+  },
+  {
+   "name": "俊佬接口",
+   "url": "http://home.jundie.top:81/top98.json",
+   "sites": 24,
+   "lives": 2,
+   "fp": "1eb798bfbd666f6e"
+  },
+  {
+   "name": "菜妮丝接口",
+   "url": "https://tv.xn--yhqu5zs87a.top",
+   "sites": 37,
+   "lives": 0,
+   "fp": "8be0852774100b93"
+  },
+  {
+   "name": "小盒子单仓",
+   "url": "http://xhztv.top/xhz",
+   "sites": 123,
+   "lives": 1,
+   "fp": "c9852084651707d6"
+  },
+  {
+   "name": "高天流云",
+   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+   "sites": 298,
+   "lives": 2,
+   "fp": "01289c0fb759f4be"
+  },
+  {
+   "name": "短剧",
+   "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
+   "sites": 35,
+   "lives": 1,
+   "fp": "b66cc60d2ef69b9f"
+  },
+  {
+   "name": "东篱线路",
+   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
+   "sites": 93,
+   "lives": 12,
+   "fp": "878da93b25333199"
+  },
+  {
+   "name": "嗷呜线路",
+   "url": "https://9763.kstore.vip/aowu.json",
+   "sites": 88,
+   "lives": 7,
+   "fp": "5e3a4ea464334fb0"
+  },
+  {
+   "name": "L佬线路",
+   "url": "https://android.lushunming.qzz.io/json/index.json",
+   "sites": 46,
+   "lives": 4,
+   "fp": "d6e039bd25ad9cb4"
+  },
+  {
+   "name": "星光影库",
+   "url": "https://xkykmovie.com/api/tvbox/config",
+   "sites": 3,
+   "lives": 0,
+   "fp": "cfd88752165f4c7c"
+  },
+  {
+   "name": "游魂·饭太硬",
+   "url": "https://www.iyouhun.com/tv/fty",
+   "sites": 49,
+   "lives": 5,
+   "fp": "e7f75624676c7211"
+  },
+  {
+   "name": "游魂·PG",
+   "url": "https://www.iyouhun.com/tv/pg",
+   "sites": 74,
+   "lives": 29,
+   "fp": "05156313d33f7982"
+  },
+  {
+   "name": "游魂·小米",
+   "url": "https://www.iyouhun.com/tv/xiaomi",
+   "sites": 47,
+   "lives": 1,
+   "fp": "20c60b013ba78ab3"
+  },
+  {
+   "name": "游魂·真心",
+   "url": "https://www.iyouhun.com/tv/zx",
+   "sites": 43,
+   "lives": 0,
+   "fp": "2075c1dd52df8ba7"
+  },
+  {
+   "name": "游魂·摸鱼",
+   "url": "https://www.iyouhun.com/tv/my",
+   "sites": 100,
+   "lives": 1,
+   "fp": "ee8ad38f74d45066"
+  },
+  {
+   "name": "游魂·二月红",
+   "url": "https://www.iyouhun.com/tv/eyh",
+   "sites": 34,
+   "lives": 3,
+   "fp": "53da094c6fbc0672"
+  },
+  {
+   "name": "游魂·驸马",
+   "url": "https://www.iyouhun.com/tv/fuma",
+   "sites": 82,
+   "lives": 4,
+   "fp": "8cc6051da86bb5fb"
+  },
+  {
+   "name": "游魂·余生",
+   "url": "https://www.iyouhun.com/tv/ys",
+   "sites": 80,
+   "lives": 12,
+   "fp": "233b23a9484e23f7"
+  },
+  {
+   "name": "游魂·少儿频道",
+   "url": "https://www.iyouhun.com/tv/sepd",
+   "sites": 25,
+   "lives": 0,
+   "fp": "0fed9150d3dbdea4"
+  },
+  {
+   "name": "小盒子·小马",
+   "url": "https://szyyds.cn/tv/x.json",
+   "sites": 62,
+   "lives": 10,
+   "fp": "b0d2c2df6461dcac"
+  },
+  {
+   "name": "挺好分享",
+   "url": "https://ztha.top/TVBox/thdjk.json",
+   "sites": 48,
+   "lives": 7,
+   "fp": "060a5c6e03923af5"
+  },
+  {
+   "name": "jigedos",
+   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/jigedos/1024/master/jsm.json",
+   "sites": 46,
+   "lives": 1,
+   "fp": "1bfd70893ed1bc51"
+  },
+  {
+   "name": "极简单仓",
+   "url": "https://jihulab.com/tvbox4431737/tvbox/-/raw/main/tv.json",
+   "sites": 140,
+   "lives": 1,
+   "fp": "f774cd785d97a33d"
+  },
+  {
+   "name": "mdxgh",
+   "url": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/md.json",
+   "sites": 67,
+   "lives": 1,
+   "fp": "1ed1ab3734ac305f"
+  },
+  {
+   "name": "noimank",
+   "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+   "sites": 64,
+   "lives": 1,
+   "fp": "9ea9b76f12e11005"
+  }
+ ]
+}
