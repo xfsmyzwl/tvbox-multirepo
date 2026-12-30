@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-30 17:19:40",
+ "updated_at": "2026-12-30 17:25:34",
  "candidates": 47,
- "valid": 29,
- "elapsed": 99.5,
+ "valid": 28,
+ "elapsed": 39.0,
  "details": [
   {
    "name": "饭太硬接口",
@@ -19,8 +19,8 @@
   {
    "name": "摸鱼儿接口",
    "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
-   "result": "fetch-error: HTTPConnectionPool(host='xn--ihqu10cn4c.xn--v4q818",
-   "kept": 0
+   "result": "ok",
+   "kept": 1
   },
   {
    "name": "王小二放牛娃接口",
@@ -127,8 +127,8 @@
   {
    "name": "短剧",
    "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
-   "result": "ok",
-   "kept": 1
+   "result": "fetch-error: HTTPConnectionPool(host='box.ufuzi.com', port=80):",
+   "kept": 0
   },
   {
    "name": "东篱线路",
@@ -181,8 +181,8 @@
   {
    "name": "小盒子多仓",
    "url": "http://xhztv.top/dc/",
-   "result": "depot ok(4/18)",
-   "kept": 4
+   "result": "depot ok(6/18)",
+   "kept": 6
   },
   {
    "name": "小盒子多仓（备）",
@@ -205,8 +205,8 @@
   {
    "name": "王二小",
    "url": "https://d.kstore.dev/download/9280/wex.json",
-   "result": "fetch-error: HTTPSConnectionPool(host='d.kstore.dev', port=443)",
-   "kept": 0
+   "result": "ok",
+   "kept": 1
   },
   {
    "name": "老刘备",
@@ -296,15 +296,15 @@
    "fp": "60af7addf89f81d4"
   },
   {
-   "name": "王小二放牛娃接口",
-   "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
-   "sites": 99,
-   "lives": 2,
-   "fp": "70feb3b73af1ac88"
+   "name": "摸鱼儿接口",
+   "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
+   "sites": 100,
+   "lives": 1,
+   "fp": "ee8ad38f74d45066"
   },
   {
-   "name": "王小二放牛娃新接口",
-   "url": "https://9280.kstore.vip/newwex.json",
+   "name": "王小二放牛娃接口",
+   "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
    "sites": 99,
    "lives": 2,
    "fp": "b65dbd0411fb1942"
@@ -350,13 +350,6 @@
    "sites": 298,
    "lives": 2,
    "fp": "01289c0fb759f4be"
-  },
-  {
-   "name": "短剧",
-   "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
-   "sites": 35,
-   "lives": 1,
-   "fp": "b66cc60d2ef69b9f"
   },
   {
    "name": "东篱线路",
@@ -415,13 +408,6 @@
    "fp": "2075c1dd52df8ba7"
   },
   {
-   "name": "游魂·摸鱼",
-   "url": "https://www.iyouhun.com/tv/my",
-   "sites": 100,
-   "lives": 1,
-   "fp": "ee8ad38f74d45066"
-  },
-  {
    "name": "游魂·二月红",
    "url": "https://www.iyouhun.com/tv/eyh",
    "sites": 34,
@@ -448,6 +434,13 @@
    "sites": 25,
    "lives": 0,
    "fp": "0fed9150d3dbdea4"
+  },
+  {
+   "name": "游魂·短剧",
+   "url": "https://www.iyouhun.com/tv/dj",
+   "sites": 35,
+   "lives": 1,
+   "fp": "b66cc60d2ef69b9f"
   },
   {
    "name": "小盒子·小马",
