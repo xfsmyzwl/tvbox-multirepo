@@ -11,7 +11,7 @@ TOKEN = os.environ.get("GITEE_TOKEN", "").strip()
 OWNER = os.environ.get("GITEE_OWNER", "bbqh").strip()
 REPO = os.environ.get("GITEE_REPO", "static-assets").strip()
 BRANCH = os.environ.get("GITEE_BRANCH", "master").strip()
-PATH = os.environ.get("GITEE_PATH", "assets/cover.png").strip()
+PATH = os.environ.get("GITEE_PATH", "tv.png").strip()
 LOCAL = sys.argv[1] if len(sys.argv) > 1 else "output/cover.png"
 
 
@@ -29,13 +29,18 @@ def main():
 
     r = requests.get(api, params={"access_token": TOKEN, "ref": BRANCH}, timeout=25)
     sha = None
+    info = None
     if r.status_code == 200:
-        info = r.json()
+        try:
+            info = r.json()
+        except Exception:
+            info = None
+    if isinstance(info, dict) and info.get("sha"):
         sha = info.get("sha")
         if sha == local_sha:
             print("[gitee] unchanged, sha=%s" % sha)
             return
-    elif r.status_code != 404:
+    elif r.status_code not in (200, 404):
         print("[gitee] get failed: %s %s" % (r.status_code, r.text[:200]))
 
     form = {
