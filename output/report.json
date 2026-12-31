@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-31 03:44:05",
+ "updated_at": "2026-12-31 14:50:21",
  "candidates": 47,
- "valid": 28,
- "elapsed": 41.0,
+ "valid": 27,
+ "elapsed": 54.4,
  "details": [
   {
    "name": "饭太硬接口",
@@ -19,8 +19,8 @@
   {
    "name": "摸鱼儿接口",
    "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
-   "result": "ok",
-   "kept": 1
+   "result": "fetch-error: HTTPConnectionPool(host='xn--ihqu10cn4c.xn--v4q818",
+   "kept": 0
   },
   {
    "name": "王小二放牛娃接口",
@@ -109,7 +109,7 @@
   {
    "name": "真心",
    "url": "https://www.252035.xyz/z/FongMi.json",
-   "result": "not-json",
+   "result": "fetch-error: HTTPSConnectionPool(host='www.252035.xyz', port=44",
    "kept": 0
   },
   {
@@ -163,8 +163,8 @@
   {
    "name": "游魂多仓",
    "url": "https://www.iyouhun.com/tv/dc",
-   "result": "depot ok(19/23)",
-   "kept": 19
+   "result": "depot ok(18/23)",
+   "kept": 18
   },
   {
    "name": "游魂多仓（备）",
@@ -181,8 +181,8 @@
   {
    "name": "小盒子多仓",
    "url": "http://xhztv.top/dc/",
-   "result": "depot ok(6/18)",
-   "kept": 6
+   "result": "depot ok(4/18)",
+   "kept": 4
   },
   {
    "name": "小盒子多仓（备）",
@@ -296,13 +296,6 @@
    "fp": "60af7addf89f81d4"
   },
   {
-   "name": "摸鱼儿接口",
-   "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
-   "sites": 100,
-   "lives": 1,
-   "fp": "ee8ad38f74d45066"
-  },
-  {
    "name": "王小二放牛娃接口",
    "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
    "sites": 99,
@@ -387,13 +380,6 @@
    "fp": "e7f75624676c7211"
   },
   {
-   "name": "游魂·PG",
-   "url": "https://www.iyouhun.com/tv/pg",
-   "sites": 74,
-   "lives": 29,
-   "fp": "05156313d33f7982"
-  },
-  {
    "name": "游魂·小米",
    "url": "https://www.iyouhun.com/tv/xiaomi",
    "sites": 47,
@@ -406,6 +392,13 @@
    "sites": 43,
    "lives": 0,
    "fp": "2075c1dd52df8ba7"
+  },
+  {
+   "name": "游魂·摸鱼",
+   "url": "https://www.iyouhun.com/tv/my",
+   "sites": 100,
+   "lives": 1,
+   "fp": "ee8ad38f74d45066"
   },
   {
    "name": "游魂·二月红",
