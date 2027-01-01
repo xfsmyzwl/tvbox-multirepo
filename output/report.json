@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-01 03:59:52",
+ "updated_at": "2027-01-01 15:15:18",
  "candidates": 47,
  "valid": 26,
- "elapsed": 43.9,
+ "elapsed": 51.7,
  "details": [
   {
    "name": "饭太硬接口",
@@ -109,7 +109,7 @@
   {
    "name": "真心",
    "url": "https://www.252035.xyz/z/FongMi.json",
-   "result": "fetch-error: HTTPSConnectionPool(host='www.252035.xyz', port=44",
+   "result": "fetch-error: HTTP 404",
    "kept": 0
   },
   {
