@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-01 15:15:18",
+ "updated_at": "2027-01-02 04:03:19",
  "candidates": 47,
  "valid": 26,
- "elapsed": 51.7,
+ "elapsed": 57.9,
  "details": [
   {
    "name": "饭太硬接口",
@@ -73,7 +73,7 @@
   {
    "name": "HG接口",
    "url": "https://api.hgyx.vip/hgyx.json",
-   "result": "fetch-error: HTTPSConnectionPool(host='api.hgyx.vip', port=443)",
+   "result": "not-json",
    "kept": 0
   },
   {
@@ -229,8 +229,8 @@
   {
    "name": "挺好多仓",
    "url": "http://ztha.top/TVBox/GYCK.json",
-   "result": "depot ok(6/32)",
-   "kept": 6
+   "result": "depot ok(5/32)",
+   "kept": 5
   },
   {
    "name": "ttkx",
@@ -259,7 +259,7 @@
   {
    "name": "jundie",
    "url": "http://home.jundie.top:81/TVBox/yosakoi.json",
-   "result": "not-json",
+   "result": "fetch-error: HTTPConnectionPool(host='home.jundie.top', port=81",
    "kept": 0
   },
   {
@@ -313,8 +313,8 @@
    "name": "哈基米",
    "url": "https://17264.kstore.space/哈基米.png",
    "sites": 166,
-   "lives": 5,
-   "fp": "7c49f821dd59d410"
+   "lives": 6,
+   "fp": "033068f674cfd597"
   },
   {
    "name": "动漫城接口",
