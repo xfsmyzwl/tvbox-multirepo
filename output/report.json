@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-02 04:03:19",
+ "updated_at": "2027-01-02 14:46:23",
  "candidates": 47,
  "valid": 26,
- "elapsed": 57.9,
+ "elapsed": 47.1,
  "details": [
   {
    "name": "饭太硬接口",
@@ -19,8 +19,8 @@
   {
    "name": "摸鱼儿接口",
    "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
-   "result": "ok",
-   "kept": 1
+   "result": "fetch-error: HTTPConnectionPool(host='xn--ihqu10cn4c.xn--v4q818",
+   "kept": 0
   },
   {
    "name": "王小二放牛娃接口",
@@ -163,7 +163,7 @@
   {
    "name": "游魂多仓",
    "url": "https://www.iyouhun.com/tv/dc",
-   "result": "depot ok(17/23)",
+   "result": "depot ok(17/22)",
    "kept": 17
   },
   {
@@ -181,8 +181,8 @@
   {
    "name": "小盒子多仓",
    "url": "http://xhztv.top/dc/",
-   "result": "depot ok(6/18)",
-   "kept": 6
+   "result": "depot ok(4/18)",
+   "kept": 4
   },
   {
    "name": "小盒子多仓（备）",
@@ -229,8 +229,8 @@
   {
    "name": "挺好多仓",
    "url": "http://ztha.top/TVBox/GYCK.json",
-   "result": "depot ok(5/32)",
-   "kept": 5
+   "result": "depot ok(6/32)",
+   "kept": 6
   },
   {
    "name": "ttkx",
@@ -259,7 +259,7 @@
   {
    "name": "jundie",
    "url": "http://home.jundie.top:81/TVBox/yosakoi.json",
-   "result": "fetch-error: HTTPConnectionPool(host='home.jundie.top', port=81",
+   "result": "not-json",
    "kept": 0
   },
   {
@@ -296,13 +296,6 @@
    "fp": "60af7addf89f81d4"
   },
   {
-   "name": "摸鱼儿接口",
-   "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
-   "sites": 100,
-   "lives": 1,
-   "fp": "ee8ad38f74d45066"
-  },
-  {
    "name": "王小二放牛娃接口",
    "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
    "sites": 99,
@@ -312,9 +305,9 @@
   {
    "name": "哈基米",
    "url": "https://17264.kstore.space/哈基米.png",
-   "sites": 166,
+   "sites": 167,
    "lives": 6,
-   "fp": "033068f674cfd597"
+   "fp": "2c7aa04f9fd2650e"
   },
   {
    "name": "动漫城接口",
@@ -392,6 +385,13 @@
    "sites": 48,
    "lives": 1,
    "fp": "748448e6e9f33e02"
+  },
+  {
+   "name": "游魂·摸鱼",
+   "url": "https://www.iyouhun.com/tv/my",
+   "sites": 100,
+   "lives": 1,
+   "fp": "ee8ad38f74d45066"
   },
   {
    "name": "游魂·二月红",
